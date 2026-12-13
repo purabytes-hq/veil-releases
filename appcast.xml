@@ -4,5 +4,16 @@
         <title>Veil</title>
         <description>Updates for Veil</description>
         <language>en</language>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Sun, 13 Dec 2026 19:18:09 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/purabytes-hq/veil-releases/releases/download/v0.3.0/Veil-0.3.0.zip"
+                       length="1628345"
+                       type="application/octet-stream"
+                       sparkle:edSignature="npl0nX4iOrvhc2GqaNjAZM6FALZE8AX0NrDDO+0LS9faLSvkvGXppqPlCjhsiyVgoaxEzuzPeMI40u++0/D7BQ=="/>
+        </item>
     </channel>
 </rss>
